@@ -1,0 +1,51 @@
+body {
+  display: flex;
+  justify-content: center;    /* centra tudo na horizontal */
+  align-items: flex-start;     /* alinha pelo topo (ou usa center para centrar verticalmente) */
+  gap: 3vw;                    /* espaço entre botões e semáforo, usa percentagem do ecrã */
+  margin-top: 5vh;             /* espaço do topo (5% da altura do ecrã) */;
+  background-image: url(imagens/Background.jpg);
+  background-size: cover;         
+  background-position: center;      
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+}   
+
+  .retangulo1{
+    position: absolute;
+    top: 50%;
+    left: 35%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 400px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    background-color:rgb(60, 58, 58);
+}
+.retangulo2{
+    position: absolute;
+    top: 50%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 300px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    background-color:rgb(60, 58, 58);
+}
+
+.circulo{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: relative;
+}
+
+button {
+  display: block;       /* um em baixo do outro */
+  margin-bottom: 2vh;   /* espaço vertical entre botões */
+  font-size: 1rem;      /* tamanho proporcional */
+  padding: 0.5em 1em;   /* espaço interno proporcional ao texto */
+}

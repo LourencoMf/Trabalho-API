@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semáforo</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="Index2.js"></script>
+</head>
+<body>
+    <div class="retangulo1">
+        <div id="luz_vermelho" class="circulo"></div>
+        <div id="luz_amarela" class="circulo"></div>
+        <div id="luz_green" class="circulo"></div>
+    </div>
+    <div class="retangulo2">
+        <div id="luz_vermelho2" class="circulo"></div>
+        <div id="luz_green2" class="circulo"></div>
+    </div>
+    <button id="botao" onclick="ligar_normal()" style="background-color:rgb(35, 35, 255, 0.798)">Ligar Normal</button>
+    <button id="botao" onclick="desligar_tudo()" style="background-color:rgb(35, 35, 255, 0.798)">Desligar</button>
+    <button id="botao" onclick="ligar_vermelho()" style="background-color: rgb(232, 34, 34);">Ligar Vermelho</button>
+    <button id="botao" onclick="ligar_amarelo()" style="background-color:rgb(251, 251, 44)">Ligar Amarelo</button>
+    <button id="botao" onclick="ligar_verde()" style="background-color:rgb(37, 226, 37)">Ligar Verde</button>
+</body>
+</html>
